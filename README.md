@@ -6,7 +6,7 @@ VibeSec Scanner is a specialized security auditing tool designed for application
 
 ---
 
-## 🎯 Why VibeSec Scanner?
+## Why VibeSec Scanner?
 
 AI coding tools are incredible productivity multipliers, but they often generate code with security blind spots:
 
@@ -20,7 +20,7 @@ VibeSec Scanner knows these patterns and checks for them automatically.
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Using as a Claude Skill
 
@@ -98,7 +98,7 @@ VibeSec Scanner knows these patterns and checks for them automatically.
 
 ---
 
-## 🏗️ Supported Stacks
+## Supported Stacks
 
 ### Frameworks
 Next.js • SvelteKit • Remix • Nuxt • Astro • Express • Fastify • NestJS • FastAPI • Django • Flask • Rails • Laravel • Spring Boot
@@ -117,7 +117,7 @@ Lovable • Bolt.new • v0.dev • Replit • Cursor • Windsurf • GitHub Co
 
 ---
 
-## 📋 CVE Coverage
+## CVE Coverage
 
 VibeSec Scanner checks for patterns associated with:
 
@@ -178,7 +178,7 @@ VibeSec Scanner checks for patterns associated with:
 
 ---
 
-## 🎨 Example Output
+##  Example Output
 
 ### Findings Summary
 ```
@@ -240,7 +240,7 @@ Do not mark this task complete until every item above is addressed and the verif
 
 ---
 
-## 🔧 Platform-Specific Checks
+## Platform-Specific Checks
 
 VibeSec Scanner includes deep knowledge of platform-specific vulnerabilities:
 
@@ -274,7 +274,7 @@ See [references/platform-checks.md](references/platform-checks.md) for the compl
 
 ---
 
-## 📚 How It Works
+## How It Works
 
 1. **Stack Detection**: Identifies your framework, database, auth provider, hosting platform, and AI builder
 2. **Comprehensive Scan**: Runs 200+ security checks across all severity tiers
@@ -285,7 +285,7 @@ See [references/platform-checks.md](references/platform-checks.md) for the compl
 
 ---
 
-## 🎯 Use Cases
+##  Use Cases
 
 ### For Developers
 - **Pre-deployment audit**: Scan before pushing to production
@@ -305,7 +305,7 @@ See [references/platform-checks.md](references/platform-checks.md) for the compl
 
 ---
 
-## 🛠️ Advanced Features
+##  Advanced Features
 
 ### Partial Scan Support
 Don't have the full codebase? No problem. VibeSec Scanner works with:
@@ -328,7 +328,7 @@ The mega-prompt is specifically formatted for AI coding assistants:
 
 ---
 
-## 📖 Documentation
+##  Documentation
 
 - **[SKILL.md](SKILL.md)**: Complete skill specification and scanning logic
 - **[references/platform-checks.md](references/platform-checks.md)**: Platform-specific vulnerability patterns
@@ -336,7 +336,7 @@ The mega-prompt is specifically formatted for AI coding assistants:
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 VibeSec Scanner is designed to evolve with the AI coding ecosystem. Contributions welcome:
 
@@ -348,7 +348,7 @@ Open an issue or submit a PR with your findings.
 
 ---
 
-## ⚠️ Limitations
+## Limitations
 
 - **Not a replacement for manual security review**: VibeSec Scanner catches common patterns but cannot understand complex business logic vulnerabilities
 - **Requires code access**: Cannot scan compiled binaries or obfuscated code
@@ -357,13 +357,13 @@ Open an issue or submit a PR with your findings.
 
 ---
 
-## 📜 License
+##  License
 
 This skill is provided as-is for security research and code auditing purposes.
 
 ---
 
-## 🔗 Related Resources
+##  Related Resources
 
 - [OWASP Top 10](https://owasp.org/www-project-top-ten/)
 - [OWASP API Security Top 10](https://owasp.org/www-project-api-security/)
@@ -374,7 +374,7 @@ This skill is provided as-is for security research and code auditing purposes.
 
 ---
 
-## 💬 Support
+##  Support
 
 Using VibeSec Scanner with Claude? Just say:
 ```
